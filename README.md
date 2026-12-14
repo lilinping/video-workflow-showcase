@@ -1,27 +1,39 @@
-# SpeakGo · 视频制作与运营演示
+# SpeakGo｜从一句需求到可审的成片
 
-**一枚蓝圆片，怎么多了一枚？** 这条 90 秒演示把一个英语小课拆成六个镜头。先看脚本如何给观众留出答题时间，再看动画、英文合成语音和双语字幕怎样配合。最后，用故意设计的穿帮对比一次局部返工。
+告诉我**给谁看、希望观众看完能做什么、片长和横竖屏**。SpeakGo 是一套 AI 视频制作与运营工作流：把目标写成脚本和分镜，制作或整理素材，按动作合成声音、字幕和画面。先交你看样片，指出哪一秒不对，就从那一段查起。
 
-[下载 90 秒演示（MP4，6.46 MB）](https://github.com/lilinping/video-workflow-showcase/raw/refs/heads/main/SpeakGo-Video-Workflow-90s.mp4) · [查看使用说明（中文 PDF，3 页）](SpeakGo-视频制作与运营-演示使用说明.pdf)
+**直接看：[90 秒制作系统演示](SpeakGo-Video-System-v2.mp4)**。开头是同一流程下的两项不同需求，左右都是实际成片摘录，不是一次点击生成两个版本。
 
-如果浏览器不直接播放，请下载 MP4 后打开声音，竖屏观看。
+| 你给的目标 | 这次交付的样片 |
+| --- | --- |
+| 帮初学者分清 on 和 in。 | 30 秒竖版双语小课。英文合成语音、双语字幕，提问后留 2.8 秒作答。 |
+| 用 15 秒讲一颗蓝星点亮小镇。 | 15 秒横版动画。中文故事字幕，用原创乐音配合亮灯动作。 |
 
-- **00:25–00:55**　完整的 30 秒小课。先看圆片在盒盖上，再看它移入盒内。提问后有 2.8 秒安静时间，试着先说出答案。
-- **00:55 起**　看手指移开后的桌面。A 版故意多留一枚，B 版只保留盒内那枚。2.4 秒的修补区间包含 60 帧，编码前比较有 40 帧画面发生变化。这不是提速比例。
+## 脚本不是把需求换个说法
 
-这是原创合成示例。片中的发布与复盘是方法演示，不是实际平台投稿、直播或流量数据。这里只展示作品与使用说明，不提供技能本体或源码。需要演示或咨询使用，请联系[作者](https://github.com/lilinping)。请勿在公开讨论中发账号信息或未公开素材。
+- **双语教学片**：先让观众看到盒面和盒内两种位置，再问 *Is it on or in?*，停 2.8 秒，揭晓答案，最后换一个例子检查他是不是真分清了。
+- **横版故事片**：先给出没亮的镇子，再让蓝星进入画面，最后让窗户逐盏亮起来。把「点亮小镇」写成三个能看见的动作，不靠旁白解释。
+
+## 哪一步由技能接管？
+
+Mac 上的现有技能用两份脱敏简报实跑了后期预检。它为两个任务分别生成「剪辑 → 合成 → 审片 → 交付」计划：教学样例有旁白要求，计划就把旁白和补录回听列入；故事样例没有，就不强加。交付不能跳过合成和审片。**4 次正常检查通过，8 次故意缺项被拦截**，包括缺听审、跳过第二遍审片、素材与登记版本不一致、未写验收标准。预检没有渲染或发布两部样片；上面的 90 秒演示和这次实测是两份不同的证据。
+
+**45 秒看质检。** 我们故意在画面里多留一枚蓝片。在 60 帧修订窗口内，按本例的颜色规则同时检查桌面和盒内，修前标出 34 帧、修后 0 帧。它能帮助找到疑点，不能代替看完整片，也不是通用速度或质量承诺。
+
+素材权利、成片版本、平台和时间由你确认后，再安排发布。演示用原创合成画面，不含真实客户资料或平台操作；没有实际投稿、直播或流量结果。**技能不开放源码。想看自己的题材怎么做，请私信作者，先不用发私有素材。**
 
 ---
 
-## SpeakGo · Video production and publishing workflow
+## SpeakGo | From brief to review cut
 
-**One blue dot. Why are there two?** This 90-second walkthrough follows a six-shot English lesson from script to animation, offline English speech synthesis and bilingual captions. A deliberate continuity error shows what a local fix looks like.
+Tell us the audience, the result you want, length and format. This AI video workflow turns a brief into a script, storyboard, assets, sound, captions and a review cut. An edit can start with a timecode rather than a full restart.
 
-[Download the 90-second video (MP4, 6.46 MB)](https://github.com/lilinping/video-workflow-showcase/raw/refs/heads/main/SpeakGo-Video-Workflow-90s.mp4) · [Open the three-page guide (Chinese PDF)](SpeakGo-视频制作与运营-演示使用说明.pdf)
+[Watch the 90-second walkthrough](SpeakGo-Video-System-v2.mp4). The opening plays two separate examples side by side: a 30-second portrait lesson with synthesized English speech and bilingual captions, and a 15-second landscape animation with an original score. These are illustrative briefs, not client projects or a one-click transformation.
 
-Watch in portrait mode with sound on. If your browser cannot play the video inline, download it first.
+### What the current skill actually did
 
-- **00:25–00:55** — Watch the full 30-second lesson. The dot moves from *on* the box to *in* the box. Try answering during the 2.8-second pause.
-- **From 00:55** — Watch the tabletop when the hand moves away. Version A deliberately leaves a second dot. Version B keeps only the dot inside the box. Of the 60 frames in the 2.4-second repair window, 40 changed before encoding. That is a visual comparison, not a speed claim.
+We ran the existing Mac workflow's preflight on two anonymized briefs. It produced separate edit → assembly → review → delivery plans, added voiceover and pickup listening checks only where the brief called for them, and required assembly and review before delivery. **Four valid checks passed; all eight deliberate omissions or mismatches were rejected**, including missing listening review, skipped second-pass review, a source asset mismatch, and missing acceptance criteria. This run did not render or publish either sample; the walkthrough and this preflight are separate evidence.
 
-All visuals and audio are original or synthesized for this example. The publishing and analytics sections illustrate a method, not a live post, stream or traffic report. This showcase does not include the skill or its source code. For a demo or access, contact [the author](https://github.com/lilinping). Please keep private footage and account details out of public discussions.
+The scripts took different approaches: the lesson shows two positions, asks the viewer to choose, pauses for an answer, then checks with a fresh example. The story turns its goal into a visual sequence: dark town, arriving star, one window at a time.
+
+At 00:45, see a deliberately duplicated object. A case-specific color check flagged 34 of the 60 frames in the repair window before the fix and none after. This is a review aid, not a quality guarantee. Publishing requires approval and rights clearance. No real posting, livestream or traffic results are shown. The skill itself remains private; contact the author for a demonstration.
