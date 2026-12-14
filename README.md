@@ -20,6 +20,12 @@ Mac 上的现有技能用两份脱敏简报实跑了后期预检。它为两个�
 
 **45 秒看质检。** 我们故意在画面里多留一枚蓝片。在 60 帧修订窗口内，按本例的颜色规则同时检查桌面和盒内，修前标出 34 帧、修后 0 帧。它能帮助找到疑点，不能代替看完整片，也不是通用速度或质量承诺。
 
+## 没装视频插件，怎么先看效果？
+
+比如做一道选择题，你想确认答案有没有提前出现。独立版 v0.3 不装 Remotion 或 HyperFrames 也能生成带标题和字幕的离线预览页，按帧定位到揭晓答案前后。导出 MP4 还需要本机有支持字幕渲染和 H.264 编码的 FFmpeg。
+
+另一次独立测试导出了 **4 秒无声竖屏样片（25 帧/秒，共 100 帧）**，不是上面的 90 秒演示。测试只覆盖基础排版和时序，不代表能替代两套工具的高级动效，也还没在 Hermes 中实跑。
+
 素材权利、成片版本、平台和时间由你确认后，再安排发布。演示用原创合成画面，不含真实客户资料或平台操作；没有实际投稿、直播或流量结果。**技能不开放源码。想看自己的题材怎么做，请私信作者，先不用发私有素材。**
 
 ---
@@ -29,6 +35,12 @@ Mac 上的现有技能用两份脱敏简报实跑了后期预检。它为两个�
 Tell us the audience, the result you want, length and format. This AI video workflow turns a brief into a script, storyboard, assets, sound, captions and a review cut. An edit can start with a timecode rather than a full restart.
 
 [Watch the 90-second walkthrough](SpeakGo-Video-System-v2.mp4). The opening plays two separate examples side by side: a 30-second portrait lesson with synthesized English speech and bilingual captions, and a 15-second landscape animation with an original score. These are illustrative briefs, not client projects or a one-click transformation.
+
+### Can I preview a scene without video plugins?
+
+For a quiz, you might want to check that the answer doesn't appear too soon. The standalone v0.3 prototype can generate an offline preview with titles, captions and frame seeking without Remotion or HyperFrames. MP4 export requires a local FFmpeg build with subtitle rendering and H.264 encoding.
+
+A separate export test produced **4 seconds of silent portrait video (25 fps, 100 frames)**, not the 90-second walkthrough above. This test covered basic layout and timing, not advanced motion effects. We haven't tested the workflow in Hermes yet.
 
 ### What the current skill actually did
 
