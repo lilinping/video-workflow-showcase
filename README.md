@@ -1,9 +1,17 @@
 <a id="speakgo-video-workflow-showcase-from-brief-to-review-cut"></a>
 # SpeakGo Video Workflow Showcase
 
-[简体中文](README.zh-CN.md) · [Watch the 90-second v2 cut](SpeakGo-Video-System-v2.mp4) · [Review guide in Chinese](SpeakGo-视频制作与运营-演示使用说明.pdf)
+**This is a hands-on video review lesson for creators and editors.** Two 90-second videos show how to spot a continuity error, explain the fix and check the revised shot. A video player is all you need.
 
-**Write a revision request an editor can act on.** In the 90-second walkthrough, one blue piece becomes two. Find the extra piece, say what should stay and verify the repair in the same file. Use the [bilingual review sheet](review-sheet.md) to record what you saw.
+[简体中文](README.zh-CN.md) · [Watch the landscape cut](SpeakGo-Video-System-v2.mp4) · [Watch the portrait cut](SpeakGo-Video-Workflow-90s.mp4) · [Bilingual review sheet](review-sheet.md)
+
+| What you want to learn | Where to look |
+| --- | --- |
+| Why does a shot feel wrong? | Compare **00:45** with **00:47** in the landscape cut. A single blue piece appears in two places at once. |
+| How do you tell the editor what to fix? | Use the [review sheet](review-sheet.md) to name the file, give a timestamp and say which movement to preserve. |
+| Did the fix survive a different edit? | Check the side-by-side view at **00:55** and the matching moment at **00:41.40** in the portrait cut. |
+
+[Illustrated guide in Chinese](SpeakGo-视频制作与运营-演示使用说明.pdf) · [More studio work](https://video.morain.xin/#works) · [How production works](https://video.morain.xin/#process)
 
 ## Review this cut
 
