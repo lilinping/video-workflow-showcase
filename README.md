@@ -1,65 +1,54 @@
 <a id="speakgo-video-workflow-showcase-from-brief-to-review-cut"></a>
 # SpeakGo Video Workflow Showcase
 
-**A video review kit for creators, clients and editors who need to describe a change and check it across different cuts.**
+**Two 90-second videos and a reusable English–Chinese review sheet help creators, clients and editors agree on which cut to change, what to keep and how to check the result.**
 
-[简体中文](README.zh-CN.md) · [Watch the landscape cut](SpeakGo-Video-System-v2.mp4) · [Watch the portrait cut](SpeakGo-Video-Workflow-90s.mp4) · [Copy the review sheet](review-sheet.md)
+[简体中文](README.zh-CN.md) · [Watch landscape](SpeakGo-Video-System-v2.mp4) · [Watch portrait](SpeakGo-Video-Workflow-90s.mp4) · [Copy the review sheet](review-sheet.md) · [Full studio project](https://github.com/lilinping/auto-video-website)
 
-The same action appears at different times in the two edits. A timestamp alone can send the editor to the wrong shot. Open both demos in any video player to practice matching each timestamp to the right file.
+The same action happens at different times in the two cuts. A timestamp alone can send an editor to the wrong shot. A request to “remove the blue piece” could erase the one that belongs in the box. The demos show how to avoid both mistakes.
 
-| Included | What you can do with it |
+| What you get | How to use it on your own project |
 | --- | --- |
-| [Landscape walkthrough · 90 s](SpeakGo-Video-System-v2.mp4) | Spot a continuity error and compare the original and revised shots side by side. |
-| [Portrait walkthrough · 90 s](SpeakGo-Video-Workflow-90s.mp4) | Find the same action in a different edit and check that the fix holds. |
-| [Bilingual review sheet](review-sheet.md) | Copy the blank form for your project. The filled example shows how to request a change, protect the rest of the shot and record the result. |
-| [Illustrated guide in Chinese](SpeakGo-视频制作与运营-演示使用说明.pdf) | Match the time printed inside a lesson to the time shown by the video player. |
+| Landscape MP4 · 1440 × 810 | Creators can use the side-by-side example to show exactly which part of a shot needs a change. |
+| Portrait MP4 · 1080 × 1920 | Editors can follow the action into a different cut and record a separate finding for that version. |
+| Bilingual review sheet · nine blank fields and a worked example | Clients can copy one form per issue. Specify what to change and what to keep, then add the revised filename, timestamp, finding and remaining checks. |
+| [Illustrated guide in Chinese](SpeakGo-视频制作与运营-演示使用说明.pdf) | Page 3 shows how to convert a time printed inside a lesson to a position in the full video. |
 
-**Related projects.** This repository gives you finished examples to review. The [studio skill catalog](https://video.morain.xin/#skills) explains what each of the six core video production skills does. [Video Skill Studio](https://github.com/lilinping/auto-video-website) helps clients and production teams track briefs, quotes and deliveries.
+A video player is all you need for this exercise. To follow a project from brief and quote to delivery, try a fictional request in the local [Video Skill Studio](https://github.com/lilinping/auto-video-website) demo.
 
-[More studio work](https://video.morain.xin/#works) · [How production works](https://video.morain.xin/#process)
+[Explore six production skills](https://video.morain.xin/#skills) · [More studio work](https://video.morain.xin/#works) · [How production works](https://video.morain.xin/#process)
 
 <a id="can-the-editor-find-the-extra-piece"></a>
 ## One action, two timestamps
 
-SpeakGo’s English lesson follows one blue piece from *on* a box to *in* it. The **16.40 s** label on screen is measured from the start of the lesson. The player starts counting from the beginning of each walkthrough.
+The **16.40 s** label counts from the start of the English lesson. The player counts from the start of each walkthrough. Pair the filename with the player time so the next person sees the shot you mean.
 
-| Open the demo | Seek to 00:16.40 | Use the player time for this cut |
+| Walkthrough | Seek to 00:16.40 | Use this cut’s player time |
 | --- | --- | --- |
-| [Landscape](SpeakGo-Video-System-v2.mp4) | Three storyboard panels | **00:47** shows the deliberate error. One blue piece is on the table and another is in the box. |
-| [Portrait](SpeakGo-Video-Workflow-90s.mp4) | Six storyboard panels | **00:41.40** shows the revised action. Only the piece in the box remains. |
-
-On the [review sheet](review-sheet.md), pair each filename with its own player time. A and B are the before and after views **inside the landscape video**. The portrait video gives you a second place to check the corrected move.
+| [Landscape](SpeakGo-Video-System-v2.mp4) | Three storyboard panels | **00:47** shows a deliberate error. A blue piece appears on the table and in the box at once. |
+| [Portrait](SpeakGo-Video-Workflow-90s.mp4) | Six storyboard panels | The lesson starts at **00:25**. Add 16.40 seconds to find the corrected move at **00:41.40**. |
 
 ## Review this cut
 
-Open [the landscape walkthrough](SpeakGo-Video-System-v2.mp4). If GitHub shows only the file page, download the MP4 and open it locally. Play the move once at normal speed. Then pause at these three points and check the tabletop and the box together.
+Open the [landscape video](SpeakGo-Video-System-v2.mp4). If GitHub only shows the file page, download the MP4. Play the move at normal speed, then compare this edit request with the worked example on the [review sheet](review-sheet.md).
 
-| Player time | What to look for |
-| --- | --- |
-| **00:45** | One piece on the table. The open box is empty. |
-| **00:47** | The hand has moved a piece into the box. A second piece remains on the table. The label **16.40** is the time inside the lesson. |
-| **00:55** | Compare the two panels. A has two pieces. B has one in the box and none on the table. |
-
-Copy the blank table in the [review sheet](review-sheet.md), fill in the filename, time and change, then compare your request with this one.
-
-> **SpeakGo-Video-System-v2.mp4 · 00:47**
+> **SpeakGo-Video-System-v2.mp4 · 00:45–00:47**
 >
-> At 00:45 there’s one blue piece. At 00:47 I can see two. Remove the extra one on the table. Keep the hand movement and the piece in the box. Replay the move through the moment the hand leaves. The table should be empty and the box should contain one piece.
+> At first there’s one blue piece on the table and the box is empty. After the hand puts the piece in the box, another one remains on the table. Remove only the extra piece on the table. Keep the hand movement and the piece in the box. Replay the move. When the hand leaves, the table should be clear and the box should contain one piece.
 
-**Try the other cut.** In the [portrait walkthrough](SpeakGo-Video-Workflow-90s.mp4), the lesson starts at **00:25**. Add 16.40 seconds to get **00:41.40** on the player. Record the result against that file. The box holds one piece and the table is clear. Page 3 of the [Chinese guide](SpeakGo-视频制作与运营-演示使用说明.pdf) explains the offset.
+**Check the landscape edit.** Pause the same file at **00:55**. Panel A shows two pieces. Panel B shows just the one in the box. Both panels are in the landscape video.
 
-To practice taking a fictional brief and tracking its review, try [Video Skill Studio](https://github.com/lilinping/auto-video-website) separately. This exercise works with a player alone.
+**Log the portrait edit separately.** In the “Revised file, time and finding” field, write `SpeakGo-Video-Workflow-90s.mp4 · 00:41.40 · Table clear, one piece in the box`. Both adjoining cuts and the audio still need review. Watch the entire delivery file with sound before signing off.
 
-## The idea
+<a id="the-idea"></a>
+## What to check against the brief
 
-Why does one extra piece matter? A learner needs to see the same object move from *on* the box to *in* it. With two pieces, the viewer could think the hand picked up a different one. The opening pairs excerpts from two briefs that call for different review questions.
+The lesson depends on seeing the same piece move from *on* the box to *in* it. A second piece makes it look as though the hand switched props. The walkthrough opens with excerpts from two briefs that call for different checks.
 
 | Brief | What the editor made | What to watch for |
 | --- | --- | --- |
 | Help a beginner distinguish *on* from *in*. | A 30-second portrait lesson with synthesized English speech and bilingual captions. | The lesson shows two positions, asks “Is it on or in?”, leaves 2.8 seconds to answer and checks understanding with a new example. |
 | Show a blue star lighting up a town. | A 15-second landscape animation with Chinese captions and an original score. | The town starts dark. The star arrives. Windows light up one at a time, in rhythm with the music. |
-
-For your own review, name the action that carries the idea. After a revision, check the reported moment and its surrounding shots. Play the full delivery version with sound before signing off.
 
 ## Demo and verification notes
 
