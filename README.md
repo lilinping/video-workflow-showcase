@@ -1,23 +1,27 @@
 <a id="speakgo-video-workflow-showcase-from-brief-to-review-cut"></a>
 # SpeakGo Video Workflow Showcase
 
-**This is a practical guide to reviewing a video with an editor.** A note like “something looks off” leaves the editor guessing. The walkthroughs show creators, clients and editors how to work from the original brief, identify the exact shot that breaks the idea and check the repair.
+**A video review kit for creators, clients and editors who need to describe a change and check it across different cuts.**
 
-[简体中文](README.zh-CN.md) · [Watch the landscape cut](SpeakGo-Video-System-v2.mp4) · [Watch the portrait cut](SpeakGo-Video-Workflow-90s.mp4) · [Bilingual review sheet](review-sheet.md)
+[简体中文](README.zh-CN.md) · [Watch the landscape cut](SpeakGo-Video-System-v2.mp4) · [Watch the portrait cut](SpeakGo-Video-Workflow-90s.mp4) · [Copy the review sheet](review-sheet.md)
 
-**All you need is a video player.** The repository includes landscape and portrait walkthroughs, an illustrated guide and a bilingual review sheet. By the end you can hand an editor a specific revision request and record whether it was fixed.
+The same action appears at different times in the two edits. A timestamp alone can send the editor to the wrong shot. Open both demos in any video player to practice matching each timestamp to the right file.
 
-- **Read the brief.** Identify the action the viewer needs to understand and the picture and sound you want to preserve. In the landscape lesson, follow the blue piece from 00:45 to 00:47.
-- **Locate the problem.** Give the filename and player timestamp. Describe the action you saw, what to keep and what to change.
-- **Review the revision.** Compare the repair at 00:55 in the landscape video with the action at 00:41.40 in the portrait video. Check the adjoining shots and audio before signing off on a version.
+| Included | What you can do with it |
+| --- | --- |
+| [Landscape walkthrough · 90 s](SpeakGo-Video-System-v2.mp4) | Spot a continuity error and compare the original and revised shots side by side. |
+| [Portrait walkthrough · 90 s](SpeakGo-Video-Workflow-90s.mp4) | Find the same action in a different edit and check that the fix holds. |
+| [Bilingual review sheet](review-sheet.md) | Copy the blank form for your project. The filled example shows how to request a change, protect the rest of the shot and record the result. |
+| [Illustrated guide in Chinese](SpeakGo-视频制作与运营-演示使用说明.pdf) | Match the time printed inside a lesson to the time shown by the video player. |
 
-[Illustrated guide in Chinese](SpeakGo-视频制作与运营-演示使用说明.pdf) · [More studio work](https://video.morain.xin/#works) · [How production works](https://video.morain.xin/#process)
+**Related projects.** This repository gives you finished examples to review. The [studio skill catalog](https://video.morain.xin/#skills) explains what each of the six core video production skills does. [Video Skill Studio](https://github.com/lilinping/auto-video-website) helps clients and production teams track briefs, quotes and deliveries.
 
-## Can the editor find the extra piece?
+[More studio work](https://video.morain.xin/#works) · [How production works](https://video.morain.xin/#process)
 
-SpeakGo’s English lesson needs the viewer to follow one blue piece from *on* a box to *in* it. The two 90-second videos are different edits. The [review sheet](review-sheet.md) pairs each file with its own player time.
+<a id="can-the-editor-find-the-extra-piece"></a>
+## One action, two timestamps
 
-The player clock starts when the walkthrough begins. The **16.40 s** label on screen belongs to the shorter lesson inside it. Try both clocks and see what the editor would find.
+SpeakGo’s English lesson follows one blue piece from *on* a box to *in* it. The **16.40 s** label on screen is measured from the start of the lesson. The player starts counting from the beginning of each walkthrough.
 
 | Open the demo | Seek to 00:16.40 | Use the player time for this cut |
 | --- | --- | --- |
