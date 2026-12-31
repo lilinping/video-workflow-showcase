@@ -13,6 +13,17 @@
 
 [Illustrated guide in Chinese](SpeakGo-视频制作与运营-演示使用说明.pdf) · [More studio work](https://video.morain.xin/#works) · [How production works](https://video.morain.xin/#process)
 
+## Can the editor find the extra piece?
+
+The label **16.40 s** belongs to the lesson inside the video. Try copying it into the player, then use the time for each cut.
+
+| Open the demo | Seek to 00:16.40 | Use the player time for this cut |
+| --- | --- | --- |
+| [Landscape](SpeakGo-Video-System-v2.mp4) | Three storyboard panels | **00:47** shows the deliberate error. One blue piece is on the table and another is in the box. |
+| [Portrait](SpeakGo-Video-Workflow-90s.mp4) | Six storyboard panels | **00:41.40** shows the revised action. Only the piece in the box remains. |
+
+Put the filename and player time together on the [review sheet](review-sheet.md) so the editor can find the error and check the same action in the other cut.
+
 ## Review this cut
 
 Open [the landscape walkthrough](SpeakGo-Video-System-v2.mp4) in a video player. Download it first if GitHub only shows the file page. Use the player clock for these three stops.
