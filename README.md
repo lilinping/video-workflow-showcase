@@ -1,46 +1,48 @@
-# SpeakGo Video Workflow Showcase: from brief to review cut
+<a id="speakgo-video-workflow-showcase-from-brief-to-review-cut"></a>
+# SpeakGo Video Workflow Showcase
 
-[简体中文](README.zh-CN.md) · [Watch the 90-second showcase](SpeakGo-Video-System-v2.mp4)
+[简体中文](README.zh-CN.md) · [Watch the 90-second v2 cut](SpeakGo-Video-System-v2.mp4) · [Review guide in Chinese](SpeakGo-视频制作与运营-演示使用说明.pdf)
+
+Practice giving an editor a precise revision request. In this public video demo, a blue piece slides into a box. One version leaves a second copy on the table. Can you tell the editor what to change and how to check the fix?
 
 ## Review this cut
 
-Open [the v2 cut](SpeakGo-Video-System-v2.mp4) at **00:45**. Follow the blue piece into the box and check whether it is still on the table. Compare the two versions of that shot before reading the [review guide](SpeakGo-视频制作与运营-演示使用说明.pdf).
+1. Open [SpeakGo-Video-System-v2.mp4](SpeakGo-Video-System-v2.mp4) and seek to **00:45**. If GitHub shows a file page, download the MP4 and open it in a local player.
+2. Watch the tabletop as the piece enters the box. Pause after it lands. Count the pieces on the table and inside the box in each version.
+3. Write one note with the filename, timecode, observed problem and expected result. Compare it with this example.
+
+> **SpeakGo-Video-System-v2.mp4 · 00:45**  
+> The blue piece is inside the box, but a copy is still on the table. Remove the copy. Replay the move and check that one piece ends up in the box and none remain on the table.
+
+This exercise needs only a video player. To try the business side of a studio, use [Video Skill Studio](https://github.com/lilinping/auto-video-website) to enter a fictional brief and track its review. The two repositories work independently.
 
 ## The idea
 
-A useful video workflow should turn the viewer's goal into something visible. For a language lesson, give the learner time to answer. For a narrative, show the character's decision and its consequence. Then judge the actual version that is going to be delivered, not the prompt or a different render.
+A brief should tell the reviewer what to look for. The opening of the walkthrough pairs excerpts from two separate examples.
 
-| Stage | What you can inspect in a review |
-| --- | --- |
-| Brief and storyboard | The intended viewer, their outcome, format and duration; which action or reveal communicates the point. |
-| Review cut | Whether the cut, voice, captions and transitions support the intended timing. |
-| Targeted revision | What changed around the reported timecode, and what still needs a full playback and listening pass. |
+| Brief | What the editor made | What to watch for |
+| --- | --- | --- |
+| Help a beginner distinguish *on* from *in*. | A 30-second portrait lesson with synthesized English speech and bilingual captions. | The lesson shows two positions, asks “Is it on or in?”, leaves 2.8 seconds to answer and checks understanding with a new example. |
+| Show a blue star lighting up a town. | A 15-second landscape animation with Chinese captions and an original score. | The town starts dark. The star arrives. Windows light up one at a time, in rhythm with the music. |
 
-**What is public:** selected demos and explanations of the workflow. **What is private:** the skill implementation, internal prompts, materials and operating accounts. This is not a download or installation page, a live publishing tool or an automation performance benchmark.
+For your own review, name the action that carries the idea. After a revision, check the reported moment and its surrounding shots. Play the full delivery version with sound before signing off.
 
 ## Demo and verification notes
 
-Tell us the audience, the result you want, length and format. This AI video workflow turns a brief into a script, storyboard, assets, sound, captions and a review cut. An edit can start with a timecode rather than a full restart.
-
-[Watch the 90-second walkthrough](SpeakGo-Video-System-v2.mp4). The opening plays two separate examples side by side: a 30-second portrait lesson with synthesized English speech and bilingual captions, and a 15-second landscape animation with an original score. These are illustrative briefs, not client projects or a one-click transformation.
+The original demo notes report that a color check flagged **34 of 60 frames before the edit and 0 of 60 after**. It looked for blue in two specific places in that shot. A different scene needs a check suited to its own action.
 
 ### Can I preview a scene without video plugins?
 
-For a quiz, you might want to check that the answer doesn't appear too soon. The standalone v0.3 prototype can generate an offline preview with titles, captions and frame seeking without Remotion or HyperFrames. MP4 export requires a local FFmpeg build with subtitle rendering and H.264 encoding.
-
-A separate export test produced **4 seconds of silent portrait video (25 fps, 100 frames)**, not the 90-second walkthrough above. This test covered basic layout and timing, not advanced motion effects. We haven't tested the workflow in Hermes yet.
+You can watch both published MP4s in a local player. A separate v0.3 prototype also demonstrated frame seeking and caption timing without Remotion or HyperFrames. Its FFmpeg export test produced a silent four-second portrait clip at 25 fps (100 frames). That export used subtitle rendering and H.264 encoding. The prototype and export tools are outside this repository.
 
 ### What the current skill actually did
 
-We ran the existing Mac workflow's preflight on two anonymized briefs. It produced separate edit → assembly → review → delivery plans, added voiceover and pickup listening checks only where the brief called for them, and required assembly and review before delivery. **Four valid checks passed; all eight deliberate omissions or mismatches were rejected**, including missing listening review, skipped second-pass review, a source asset mismatch, and missing acceptance criteria. This run did not render or publish either sample; the walkthrough and this preflight are separate evidence.
+The original notes describe a separate planning test on two sample briefs. The lesson plan included voice and listening checks. The story had no voiceover to check. Four valid checks passed and eight incomplete or mismatched cases were rejected. Those results concern planning and review requirements. They provide no evidence of rendering, publishing or audience reach.
 
-The scripts took different approaches: the lesson shows two positions, asks the viewer to choose, pauses for an answer, then checks with a fresh example. The story turns its goal into a visual sequence: dark town, arriving star, one window at a time.
-
-At 00:45, see a deliberately duplicated object. A case-specific color check flagged 34 of the 60 frames in the repair window before the fix and none after. This is a review aid, not a quality guarantee. Publishing requires approval and rights clearance. No real posting, livestream or traffic results are shown. The skill itself remains private; contact the author for a demonstration.
-
-
----
+This repository shares finished examples and a guide. It contains no skill installer, generation service or publishing controls. Get permission for the material and destination before publishing anything.
 
 ## Credit the cut
 
-[Download BibTeX](CITATION.bib). Include the filename, timestamp and a permalink to the version you watched. For example, `lilinping, SpeakGo Video Workflow Showcase, SpeakGo-Video-System-v2.mp4, 00:45`.
+Use [CITATION.bib](CITATION.bib) and include the filename, timecode and commit permalink. A short citation for the exercise is `lilinping, SpeakGo Video Workflow Showcase, SpeakGo-Video-System-v2.mp4, 00:45`.
+
+If you watched [SpeakGo-Video-Workflow-90s.mp4](SpeakGo-Video-Workflow-90s.mp4), cite that filename and its own timecode. Citation does not grant redistribution rights.
