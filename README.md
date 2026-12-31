@@ -3,16 +3,25 @@
 
 [简体中文](README.zh-CN.md) · [Watch the 90-second v2 cut](SpeakGo-Video-System-v2.mp4) · [Review guide in Chinese](SpeakGo-视频制作与运营-演示使用说明.pdf)
 
-Practice giving an editor a precise revision request. In this public video demo, a blue piece slides into a box. One version leaves a second copy on the table. Can you tell the editor what to change and how to check the fix?
+**Write a revision request an editor can act on.** In the 90-second walkthrough, one blue piece becomes two. Find the extra piece, say what should stay and verify the repair in the same file. Use the [bilingual review sheet](review-sheet.md) to record what you saw.
 
 ## Review this cut
 
-1. Open [SpeakGo-Video-System-v2.mp4](SpeakGo-Video-System-v2.mp4) and seek to **00:45**. If GitHub shows a file page, download the MP4 and open it in a local player.
-2. Watch the tabletop as the piece enters the box. Pause after it lands. Count the pieces on the table and inside the box in each version.
-3. Write one note with the filename, timecode, observed problem and expected result. Compare it with this example.
+Open [the landscape walkthrough](SpeakGo-Video-System-v2.mp4) in a video player. Download it first if GitHub only shows the file page. Use the player clock for these three stops.
 
-> **SpeakGo-Video-System-v2.mp4 · 00:45**  
-> The blue piece is inside the box, but a copy is still on the table. Remove the copy. Replay the move and check that one piece ends up in the box and none remain on the table.
+| Player time | What to look for |
+| --- | --- |
+| **00:45** | One piece on the table. The open box is empty. |
+| **00:47** | The hand has moved a piece into the box. A second piece remains on the table. The label **16.40** is the time inside the lesson. |
+| **00:55** | Compare the two panels. A has two pieces. B has one in the box and none on the table. |
+
+Copy the blank table in the [review sheet](review-sheet.md), fill in the filename, time and change, then compare your request with this one.
+
+> **SpeakGo-Video-System-v2.mp4 · 00:47**
+>
+> Remove the duplicate on the table. Keep the hand movement and the piece in the box. Replay the move, then check that the table is empty when the hand leaves.
+
+**Try the other cut.** In the [portrait walkthrough](SpeakGo-Video-Workflow-90s.mp4), the lesson starts at **00:25**. For the same lesson time of 16.40 seconds, seek to **00:41.40**. The repaired shot shows a single piece in the box. Page 3 of the [Chinese guide](SpeakGo-视频制作与运营-演示使用说明.pdf) explains that offset.
 
 This exercise needs only a video player. To try the business side of a studio, use [Video Skill Studio](https://github.com/lilinping/auto-video-website) to enter a fictional brief and track its review. The two repositories work independently.
 
@@ -43,6 +52,6 @@ This repository shares finished examples and a guide. It contains no skill insta
 
 ## Credit the cut
 
-Use [CITATION.bib](CITATION.bib) and include the filename, timecode and commit permalink. A short citation for the exercise is `lilinping, SpeakGo Video Workflow Showcase, SpeakGo-Video-System-v2.mp4, 00:45`.
+Use [CITATION.bib](CITATION.bib) and include the filename, timecode and commit permalink. A short citation for the exercise is `lilinping, SpeakGo Video Workflow Showcase, SpeakGo-Video-System-v2.mp4, 00:47`.
 
 If you watched [SpeakGo-Video-Workflow-90s.mp4](SpeakGo-Video-Workflow-90s.mp4), cite that filename and its own timecode. Citation does not grant redistribution rights.
